@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Free Cold Email Generator for Video Editors</title>
+  <meta name="description" content="Generate a cold email to get video editing clients. Free preview before buying full template pack.">
+  <style>
+    body { font-family: Arial; max-width: 700px; margin: 40px auto; }
+    input, select, button { width: 100%; padding: 12px; margin: 10px 0; }
+    button { background: black; color: white; border: none; cursor: pointer; }
+    pre { background: #f4f4f4; padding: 15px; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+
+<h1>Free Cold Email Generator for Video Editors</h1>
+<p>Generate 1 outreach email. Want more? Get the full pack.</p>
+
+<input id="service" placeholder="Your service (e.g. Video Editing)" />
+<input id="client" placeholder="Target client (e.g. YouTube creators)" />
+<select id="tone">
+  <option>Friendly</option>
+  <option>Professional</option>
+  <option>Direct</option>
+</select>
+
+<button onclick="generate()">Generate Email</button>
+
+<pre id="output"></pre>
+
+<a href="https://gurlal3.gumroad.com/l/sjjujk" target="_blank">
+  <button>Get 50 Cold Email Templates ($10)</button>
+</a>
+
+<script>
+function generate() {
+  const service = document.getElementById("service").value;
+  const client = document.getElementById("client").value;
+  const tone = document.getElementById("tone").value;
+
+  if (!service || !client) {
+    alert("Please fill all fields");
+    return;
+  }
+
+  document.getElementById("output").textContent =
+`Hi there,
+
+I came across your work and thought I’d reach out.
+
+I’m a ${service} working with ${client} to improve their video quality and engagement.
+
+I had a small idea that could help your content perform better and wanted to see if you'd be open to a quick chat.
+
+Best,
+[Your Name]`;
+}
+</script>
+
+</body>
+</html>
